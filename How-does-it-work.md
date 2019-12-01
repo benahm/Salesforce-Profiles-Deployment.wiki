@@ -2,10 +2,10 @@
 
 <p align="center"><img src ="https://github.com/benahm/Salesforce-Profiles-Deployment/blob/master/assets/Profiles-Deployment-Overview.PNG?raw=true" alt="logo" width="600"/></p>
 
-This deployment solution is divided into several scripts
+This deployment solution ⚙️ is divided into several scripts 🧰
 
 
-### listMetadataTypes
+### listMetadataTypes 📜
 
 This scripts executes multiple actions 
 
@@ -41,22 +41,22 @@ The following metadata types are subtracted
 * RecordType
 * UserPermission
 
-### generateRetrievePackageXML
+### generateRetrievePackageXML 📝
 
 Generate a package xml to retrieve profiles from the source org, using the intersects of the metadata types listed in the first step
 
-### retrievePackage
+### retrievePackage 🧲
 
 Retrieve the profiles package from the source org, using the Salesforce CLI
 
-### generateDeployPackage
+### generateDeployPackage 📦
 
 Generate the profiles deploy package from the package retrieved in the step above
 
-### cleanProfiles
+### cleanProfiles ✨
 
 Clean the profiles package generated in the step above
 
-### deployPackage
+### deployPackage 🚀
 
 Deploy the profiles package to the target org, using the Salesforce CLI
