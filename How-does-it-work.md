@@ -1,0 +1,62 @@
+## Overview 
+
+<p align="center"><img src ="https://github.com/benahm/Salesforce-Profiles-Deployment/blob/master/assets/Profiles-Deployment-Overview.PNG?raw=true" alt="logo" width="600"/></p>
+
+This deployment solution is divided into several scripts
+
+
+### listMetadataTypes
+
+This scripts executes multiple actions 
+
+Uses the Salesforce CLI list the metadata types that the profiles depends on from the Source & Target org
+* CustomApplication
+* DataCategoryGroup
+* ApexClass
+* ApexPage
+* CustomObject
+* CustomField
+* RecordType
+* CustomTab
+* Layout
+* ExternalDataSource
+* UserPermission
+
+then uses some gradle task to intersect & subtract the metadata types listed
+
+The following metadata types are intersected
+
+* CustomApplication
+* DataCategoryGroup
+* ApexClass
+* ApexPage
+* CustomObject
+* CustomTab
+* Layout
+* ExternalDataSource
+
+The following metadata types are subtracted
+
+* CustomField
+* RecordType
+* UserPermission
+
+### generateRetrievePackageXML
+
+Generate a package xml to retrieve profiles from the source org, using the intersects of the metadata types listed in the first step
+
+### retrievePackage
+
+Retrieve the profiles package from the source org, using the Salesforce CLI
+
+### generateDeployPackage
+
+Generate the profiles deploy package from the package retrieved in the step above
+
+### cleanProfiles
+
+Clean the profiles package generated in the step above
+
+### deployPackage
+
+Deploy the profiles package to the target org, using the Salesforce CLI
