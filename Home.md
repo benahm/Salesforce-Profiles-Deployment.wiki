@@ -13,6 +13,8 @@ Profiles depend on several other metadatas
 
 While working with Salesforce, I had to deal with the profiles deployment 📦 numerous times, that's why I decided to create some [bash](https://fr.wikipedia.org/wiki/Bourne-Again_shell) & [gradle](https://gradle.org/) scripts 🧰 to help me deploy profiles more easily 
 
+ℹ️ _use the menu on the right to navigate the wiki_
+
 
 
 
