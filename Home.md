@@ -1,1 +1,20 @@
-Welcome to the Salesforce-Profiles-Deployment wiki!
+## Welcome 🎍 
+
+After few years working in the Salesforce ☁️ ecosystem, I can confirm that Profiles 🎭 are the trickiest metadata to deploy 
+
+Profiles depend on several other metadatas
+
+* Objects
+* Fields
+* Applications
+* Apex Classes
+* Visualforce Pages
+* .. and more
+
+While working with Salesforce, I had to deal with the profiles deployment 📦 numerous times, that's why I decided to create some [bash](https://fr.wikipedia.org/wiki/Bourne-Again_shell) & [gradle](https://gradle.org/) scripts to help me deploy profiles more easily 
+
+
+
+
+
+
