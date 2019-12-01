@@ -1,5 +1,5 @@
 ## Menu
 
-* **[Requirements](wiki/Requirements)**
-* **[How to use it](wiki/How-to-use-it)**
-* **[How does it work](wiki/How-does-it-work)**
+* **[Requirements](https://github.com/benahm/Salesforce-Profiles-Deployment/wiki/Requirements)**
+* **[How to use it](https://github.com/benahm/Salesforce-Profiles-Deployment/wiki/How-to-use-it)**
+* **[How does it work](https://github.com/benahm/Salesforce-Profiles-Deployment/wiki/How-does-it-work)**
