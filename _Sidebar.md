@@ -1,3 +1,3 @@
 ## Menu
 
-* [Requirements](/wiki/Requirements)
+* [Requirements](wiki/Requirements)
