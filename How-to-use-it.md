@@ -6,7 +6,7 @@ Note : _I'm using the `git bash` in order to execute bash scripts on Windows_
 
 ### Step 1
 
-Clone 🐑 the github repository : `https://github.com/benahm/Salesforce-Profiles-Deployment.git`
+Clone 🐑 the [Salesforce-Profiles-Deployment](https://github.com/benahm/Salesforce-Profiles-Deployment) github repository
 
 ### Step 2
 
@@ -18,4 +18,17 @@ Update the `config/config.properties` file section `## TO UPDATE ##`
 * `API_VERSION` : Salesfore API version that you want to use to deploy the profiles
 * `SOURCE_ORG `: Source org alias 
 * `TARGET_ORG `: Target org alias
+
+Update the `profiles.list` file add the list of profiles 🎭 you want to deploy
+
+### Step 4
+
+In Visual Studio Code 💻 Hit CTRL + SHIFT + B on your keyboard ⌨️
+
+You should be have a list of tasks
+
+
+
+
+
 
