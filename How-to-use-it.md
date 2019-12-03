@@ -23,10 +23,10 @@ Update the `profiles.list` file add the list of profiles 🎭 you want to deploy
 
 ### Step 4
 
-In Visual Studio Code 💻 Hit CTRL + SHIFT + B on your keyboard ⌨️
+In Visual Studio Code 💻 Hit `CTRL + SHIFT + B` on your keyboard ⌨️
 
 You should have a list of tasks
-* `1-profiles:list:metadatatypes` : 
+* `1-profiles:list:metadatatypes` : list all the metadatas related to profiles from Source & Target org
 * `2-profiles:generate:retrieve:packagexml` : 
 * `3-profiles:retrieve:package` :
 * `4-profiles:generate:deploypackage` :
