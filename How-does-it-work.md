@@ -9,7 +9,7 @@ This deployment solution ⚙️ is divided into several scripts 🧰
 
 This scripts executes multiple actions 
 
-Uses the Salesforce CLI list the metadata types that the profiles depends on from the Source & Target org
+Uses the Salesforce CLI to list the metadata types that the profiles depends on, from the Source & Target org
 * CustomApplication
 * DataCategoryGroup
 * ApexClass
@@ -22,7 +22,7 @@ Uses the Salesforce CLI list the metadata types that the profiles depends on fro
 * ExternalDataSource
 * UserPermission
 
-then uses some gradle task to intersect & subtract the metadata types listed
+then uses some gradle tasks to intersect ✂️ & subtract ➖ the metadata types listed
 
 The following metadata types are intersected
 
