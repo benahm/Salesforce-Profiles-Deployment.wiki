@@ -4,15 +4,15 @@ This project is developed on Windows 10 (64bits)
 
 Note : _I'm using the `git bash` in order to execute bash scripts on Windows_
 
-### Step 1
+### Step 1️⃣
 
 Clone 🐑 the [Salesforce-Profiles-Deployment](https://github.com/benahm/Salesforce-Profiles-Deployment) github repository
 
-### Step 2
+### Step 2️⃣
 
 Open the project in Visual Studio Code 💻
 
-### Step 3
+### Step 3️⃣
 
 Update the `config/config.properties` file section `## TO UPDATE ##`
 * `API_VERSION` : Salesfore API version that you want to use to deploy the profiles
@@ -21,7 +21,7 @@ Update the `config/config.properties` file section `## TO UPDATE ##`
 
 Update the `profiles.list` file add the list of profiles 🎭 you want to deploy
 
-### Step 4
+### Step 4️⃣
 
 In Visual Studio Code 💻 Hit `CTRL + SHIFT + B` on your keyboard ⌨️
 
@@ -35,7 +35,7 @@ You should have a list of tasks
 
 Execute all these script with the given order if the profiles package is deployed successfully ✅ then no need the check the step 5
 
-### Step 5
+### Step 5️⃣
 
 Additional cleaning 
 
