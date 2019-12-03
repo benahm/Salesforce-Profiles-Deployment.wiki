@@ -22,7 +22,7 @@ Uses the Salesforce CLI to list the metadata types that the profiles depends on,
 * ExternalDataSource
 * UserPermission
 
-then uses some gradle tasks to intersect ✂️ & subtract ➖ the metadata types listed
+Then uses some gradle tasks to intersect ✂️ & subtract ➖ the metadata types listed
 
 The following metadata types are intersected
 
