@@ -43,7 +43,9 @@ Additional cleaning 🧹 maybe required like
 
 The scripts don't clean standard fields 
 
-if you get a deployment error like : `In field: field - no CustomField named Campaign.CampaignImageId found`
+if you get a deployment error like : 
+
+`In field: field - no CustomField named Campaign.CampaignImageId found`
 
 You should update the `config/additionalClean.list`
 
