@@ -37,9 +37,19 @@ Execute all these script with the given order if the profiles package is deploye
 
 ### Step 5️⃣
 
-Additional cleaning 
+Additional cleaning 🧹 maybe required like
 
+* Standard fields
 
+The scripts don't clean standard fields 
+
+if you get a deployment error like : `In field: field - no CustomField named Campaign.CampaignImageId found`
+
+You should update the `config/additionalClean.list`
+
+add the field with the prefix CustomField : `CustomField:Campaign.CampaignImageId`
+
+Rerun the `5-profiles:clean` again and then the `6-profiles:deploy` to redeploy
 
 
 
