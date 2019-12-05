@@ -27,7 +27,7 @@ In Visual Studio Code 💻 Hit `CTRL + SHIFT + B` on your keyboard ⌨️
 
 You should have a list of tasks
 1. `profiles:list:metadatatypes` : list all the metadatas related to profiles from the Source & Target org
-2. `profiles:generatePackage` : generate the profiles package
+2. `profiles:generate:package` : generate the profiles package
 3. `profiles:deploy` : deploy the profiles package
 
 Execute all these scripts with the given order if the profiles package is deployed successfully ✅ then no need the check the step 5
