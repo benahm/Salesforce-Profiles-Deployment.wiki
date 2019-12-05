@@ -26,14 +26,11 @@ Update the `profiles.list` file add the list of profiles 🎭 you want to deploy
 In Visual Studio Code 💻 Hit `CTRL + SHIFT + B` on your keyboard ⌨️
 
 You should have a list of tasks
-* `1-profiles:list:metadatatypes` : list all the metadatas related to profiles from the Source & Target org
-* `2-profiles:generate:retrieve:packagexml` : generate the retrieve package.xml
-* `3-profiles:retrieve:package` : retrieve the profiles package from the Source org
-* `4-profiles:generate:deploypackage` : generate the profiles deploy package
-* `5-profiles:clean` : clean the profiles deploy package
-* `6-profiles:deploy` : deploy the profiles package
+1. `profiles:list:metadatatypes` : list all the metadatas related to profiles from the Source & Target org
+2. `profiles:generatePackage` : generate the profiles package
+3. `profiles:deploy` : deploy the profiles package
 
-Execute all these script with the given order if the profiles package is deployed successfully ✅ then no need the check the step 5
+Execute all these scripts with the given order if the profiles package is deployed successfully ✅ then no need the check the step 5
 
 ### Step 5️⃣
 
@@ -51,7 +48,7 @@ You should update the `config/additionalClean.list`
 
 add the field with the prefix CustomField : `CustomField:Campaign.CampaignImageId`
 
-Rerun the `5-profiles:clean` again and then the `6-profiles:deploy` to redeploy
+Rerun the `profiles:clean` again and then the `profiles:deploy` to redeploy
 
 
 
