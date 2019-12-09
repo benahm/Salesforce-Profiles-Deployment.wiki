@@ -4,7 +4,7 @@
 
 After few years working in the Salesforce ☁️ ecosystem, I can confirm that Profiles 🎭 are the trickiest metadatas to deploy 
 
-Profiles depend on several other metadatas
+Indeed, Profiles depend on several other metadatas
 
 * Objects
 * Fields
@@ -13,7 +13,7 @@ Profiles depend on several other metadatas
 * Visualforce Pages
 * .. and more
 
-While working with Salesforce, I had to deal with the profiles deployment 📦 numerous times, that's why I decided to create some [bash](https://fr.wikipedia.org/wiki/Bourne-Again_shell) & [gradle](https://gradle.org/) scripts 🧰 to help me deploy profiles more easily 
+While working with Salesforce, I had to deal with the profiles deployment 📦 numerous times, that's why I decided to create some [bash](https://fr.wikipedia.org/wiki/Bourne-Again_shell) & [gradle](https://gradle.org/) scripts 🧰 to help me deploy profiles more easily 👌
 
 ℹ️ _use the menu on the right to navigate the wiki_
 
