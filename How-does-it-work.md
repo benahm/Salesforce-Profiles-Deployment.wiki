@@ -2,7 +2,7 @@
 
 <p align="center"><img src ="https://github.com/benahm/Salesforce-Profiles-Deployment/blob/master/assets/Profiles-Deployment-Overview.PNG?raw=true" alt="logo" width="600"/></p>
 
-This deployment solution ⚙️ is divided into several scripts 🧰
+This deployment solution ⚙️ is divided into several scripts & functions 🧰
 
 
 ### listMetadataTypes 📜
