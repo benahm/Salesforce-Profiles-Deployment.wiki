@@ -48,7 +48,7 @@ You should update the `config/additionalClean.list`
 
 add the field with the prefix CustomField : `CustomField:Campaign.CampaignImageId`
 
-Rerun the `profiles:clean` again and then the `profiles:deploy` to redeploy
+Run the `profiles:clean` and then the `profiles:deploy` to redeploy
 
 
 
