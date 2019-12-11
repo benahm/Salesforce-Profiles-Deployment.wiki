@@ -2,6 +2,8 @@
 
 <p align="center"><img src ="https://github.com/benahm/Salesforce-Profiles-Deployment/raw/master/assets/Logo.png" alt="logo" width="200"/></p>
 
+**Profiles** 🎭 in Salesforce ☁️ are a set of settings and permissions that define how a user can access records, it defines the Field Level Security and Object access, Users permissions, Tabs Settings, Apps access etc.
+
 After few years working in the Salesforce ☁️ ecosystem, I can confirm that Profiles 🎭 are the [trickiest](https://salesforce.stackexchange.com/questions/2062/what-is-the-best-way-to-deploy-profiles-in-salesforce-especially-system-admin) metadatas to deploy 
 
 Indeed, Profiles depend on several other metadatas
