@@ -23,10 +23,10 @@ Update the `profiles.list` file add the list of profiles 🎭 you want to deploy
 
 ### Step 4️⃣
 
-In Visual Studio Code 💻 Hit `CTRL + SHIFT + B` on your keyboard ⌨️
+In Visual Studio Code 💻 hit `CTRL + SHIFT + B` on your keyboard ⌨️
 
 You should have a list of tasks
-1. `profiles:list:metadatatypes` : list all the metadatas related to profiles from the Source & Target org
+1. `profiles:list:metadatatypes` : list all the metadatas related to profiles from the Source & Target orgs
 2. `profiles:generate:package` : generate the profiles package
 3. `profiles:deploy:package` : deploy the profiles package
 
@@ -38,7 +38,7 @@ Additional cleaning 🧹 maybe required like
 
 * Standard fields
 
-The scripts don't clean standard fields (_cause it's more complex to list compared to custom fields_)    
+The scripts don't clean standard fields (_cause it's more complex to list standard fields_)    
 
 If you get a deployment error like : 
 
