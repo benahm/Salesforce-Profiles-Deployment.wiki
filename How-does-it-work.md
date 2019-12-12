@@ -63,7 +63,7 @@ Clean the profiles package generated in the step above
 
 Deploy the profiles package to the target org, using the Salesforce CLI
 
-### cleanPackage ✨
+### cleanPackage 🧹
 
 Apply additional cleaning to the package
 
