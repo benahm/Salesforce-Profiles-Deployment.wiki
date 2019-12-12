@@ -41,22 +41,29 @@ The following metadata types are subtracted
 * RecordType
 * UserPermission
 
-### generateRetrievePackageXML 📝
+### generatePackage 📦
+
+##### generateRetrievePackageXML 📝
 
 Generate a package xml to retrieve profiles from the source org, using the intersects of the metadata types listed in the first step
 
-### retrievePackage 🧲
+##### retrievePackage 🧲
 
 Retrieve the profiles package from the source org, using the Salesforce CLI
 
-### generateDeployPackage 📦
+##### generateDeployPackage 🏗
 
 Generate the profiles deploy package from the package retrieved in the step above
 
-### cleanProfiles ✨
+##### cleanProfiles ✨
 
 Clean the profiles package generated in the step above
 
 ### deployPackage 🚀
 
 Deploy the profiles package to the target org, using the Salesforce CLI
+
+### cleanPackage ✨
+
+Apply additional cleaning to the package
+
