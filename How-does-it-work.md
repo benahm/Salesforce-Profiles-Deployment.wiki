@@ -51,7 +51,7 @@ Generate a package xml to retrieve profiles from the source org, using the inter
 
 Retrieve the profiles package from the source org, using the Salesforce CLI
 
-##### generateDeployPackage 🏗
+##### generateDeployPackage 🏗️
 
 Generate the profiles deploy package from the package retrieved in the step above
 
