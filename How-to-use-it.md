@@ -1,6 +1,6 @@
 ## User guide
 
-This project is developed & tested on `Windows 10` (64bits) (but it should work just fine on `Linux` & `OSX`) 
+The scripts were developed & tested on `Windows 10` (64bits) (but it should work just fine on `Linux` & `OSX`) 
 
 Note : _I'm using the `git bash` in order to execute bash scripts on Windows_
 
