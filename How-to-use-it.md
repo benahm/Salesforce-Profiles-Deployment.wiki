@@ -27,7 +27,13 @@ In Visual Studio Code 💻 hit `CTRL + SHIFT + B` on your keyboard ⌨️
 
 You should have a list of tasks
 1. `profiles:list:metadatatypes` : list all the metadatas related to profiles from the Source & Target orgs
+
+![ListMetadataTypes](https://github.com/benahm/Salesforce-Profiles-Deployment/blob/master/assets/ListMetadataTypes.gif?raw=true)
+
 2. `profiles:generate:package` : generate the profiles package
+
+![GeneratePackage](https://github.com/benahm/Salesforce-Profiles-Deployment/blob/master/assets/GeneratePackage.gif?raw=true)
+
 3. `profiles:deploy:package` : deploy the profiles package
 
 Execute all these scripts with the given order if the profiles package is deployed successfully ✅ then no need to check the step 5
