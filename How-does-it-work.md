@@ -2,7 +2,9 @@
 
 <p align="center"><img src ="https://github.com/benahm/Salesforce-Profiles-Deployment/blob/master/assets/Profiles-Deployment-Overview.PNG?raw=true" alt="logo" width="600"/></p>
 
-This Profiles deployment tool ⚙️ is divided into following scripts & functions 🧰
+This Profiles deployment tool ⚙️ uses the [Metadata API](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_intro.htm) to list the metadatas from the source & target org and build 🏗️ the right [package.xml](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/manifest_samples.htm) file 📝 to extract the profiles from the source and deploy them to the target 
+
+Here is the main scripts & functions 🧰
 
 
 ### listMetadataTypes 📜
