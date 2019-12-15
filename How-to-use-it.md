@@ -30,7 +30,7 @@ You should have a list of tasks
 2. `profiles:generate:package` : generate the profiles package
 3. `profiles:deploy:package` : deploy the profiles package
 
-Execute all these scripts with the given order if the profiles package is deployed successfully ✅ then no need the check the step 5
+Execute all these scripts with the given order if the profiles package is deployed successfully ✅ then no need to check the step 5
 
 ### Step 5️⃣
 
