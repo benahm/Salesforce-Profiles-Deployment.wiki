@@ -23,9 +23,8 @@ Update the `profiles.list` file, add the list of profiles 🎭 you want to deplo
 
 Example 
 
-`My Profile1`
-
-`My Profile2`
+    My Profile1
+    My Profile2
 
 
 ### Step 4️⃣
