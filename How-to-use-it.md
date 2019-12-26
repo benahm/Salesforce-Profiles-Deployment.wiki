@@ -19,7 +19,14 @@ Update the `config/config.properties` file section `## TO UPDATE ##`
 * `SOURCE_ORG `: Source org alias 
 * `TARGET_ORG `: Target org alias
 
-Update the `profiles.list` file add the list of profiles 🎭 you want to deploy
+Update the `profiles.list` file, add the list of profiles 🎭 you want to deploy (with a newline separator)
+
+Example 
+
+`My Profile1`
+
+`My Profile2`
+
 
 ### Step 4️⃣
 
